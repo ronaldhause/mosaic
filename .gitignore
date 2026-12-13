@@ -1,4 +1,10 @@
 pipeline/cache/
 pipeline/results/
 pipeline/work/
+pipeline/reproduce/
+pipeline/scripts/
 .nextflow*
+data/
+.archive/
+pipeline/assets/processed_outputs_manifest.tsv
+pipeline/reproduce.nf
